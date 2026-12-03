@@ -29,4 +29,8 @@ what it does and why it is built that way.
 
 I use AI every day for coding and for organizing work, and I review everything it produces.
 
-Blog (Czech and English): [jantydlacka.github.io](https://jantydlacka.github.io)
+More on my website:
+
+- [Projects](https://jantydlacka.github.io/en/projects/) – one task, two solutions, measured where possible
+- [How I work](https://jantydlacka.github.io/en/how-i-work/) – the AI agent workflow and the rules behind it
+- [Blog](https://jantydlacka.github.io/en/) (Czech and English)
