@@ -1,6 +1,8 @@
 Backend developer, mostly in PHP. I design and build internal systems, APIs and integrations with external services – e-signatures, BankID, payment
 gateways, Czech government registries. Day to day I work with PHP 8, Nette, Doctrine, MySQL, Docker, GitLab CI.
 
+Website and blog: **[jantydlacka.github.io](https://jantydlacka.github.io/en/)** – projects side by side, how I work with AI agents, posts in Czech and English.
+
 The repositories below are small, documented portfolio projects – each README explains
 what it does and why it is built that way.
 
